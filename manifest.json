@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "name": "Quest Starter Operator",
+  "version": "0.2.1",
+  "module_url": "./quest_starter-951afb4842a51cf0.wasm",
+  "sha256": "951afb4842a51cf0e7404bc9e94be12e3a2a5c88da116f7e3cd116b21a6573a3",
+  "mode": "immersive",
+  "call_limit_ms": 200,
+  "grants": {
+    "channels": [
+      "fleet_list_vehicles",
+      "fleet_monitor",
+      "fleet_monitor_disconnect"
+    ],
+    "query": [
+      "fleet_client_vehicle_list",
+      "fleet_client_vehicle_list_size",
+      "oden_external_auth_info"
+    ],
+    "publish": [],
+    "com_channels": []
+  }
+}
